@@ -632,11 +632,11 @@ with hero_l:
         <div class="hero-eyebrow">piura, perú &nbsp;·&nbsp; disponible para nuevas oportunidades</div>
         <div class="hero-title">Job Pulache<br><span class="accent">Carreño</span><span class="hero-cursor"></span></div>
         <div class="hero-role">
-            Bachiller en Sistemas &mdash; analista de datos y procesos con experiencia de campo real
-            en <b style="color:var(--text)">operaciones agrícolas</b>, <b style="color:var(--text)">recursos humanos</b>
-            y <b style="color:var(--text)">logística de almacén</b>. Transformo información dispersa
-            en reportes, automatizaciones y decisiones.
-        </div>
+    Bachiller en Sistemas especializado en <b style="color:var(--text)">análisis de operaciones</b> y
+    <b style="color:var(--text)">mejora de procesos</b> para el sector agroindustrial.
+    Transformo datos operativos en indicadores, automatizaciones y herramientas que facilitan la
+    toma de decisiones.
+</div>
         <div>
             <span class="tag">EXCEL AVANZADO</span>
             <span class="tag">AUTOMATIZACIÓN DE DATOS</span>
